@@ -33,7 +33,7 @@
 
   /* ---- FOOTER ---- */
   const footer = `<footer><div class="wrap">
-    <p>&copy; ${new Date().getFullYear()} ${NAMA}. Seluruh hak cipta dilindungi.</p>
+    <p>&copy; ${new Date().getFullYear()} ${NAMA}</p>
     <p>${MENU.map(m => `<a href="${m.h}">${m.t}</a>`).join(' · ')} · <a href="${WA}">WhatsApp</a></p>
     </div></footer>`;
 
